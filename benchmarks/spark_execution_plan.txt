@@ -1,0 +1,27 @@
+== Parsed Logical Plan ==
+'Aggregate ['SURVYEAR, 'PROV], ['SURVYEAR, 'PROV, 'COUNT(1) AS records#846, 'SUM(cast('FINALWT as bigint)) AS weight_sum#847]
++- 'Filter ('LFSSTAT = 3)
+   +- 'UnresolvedRelation [lfs], [], false
+
+== Analyzed Logical Plan ==
+SURVYEAR: bigint, PROV: bigint, records: bigint, weight_sum: bigint
+Aggregate [SURVYEAR#841L, PROV#843L], [SURVYEAR#841L, PROV#843L, count(1) AS records#846L, sum(cast(FINALWT#845L as bigint)) AS weight_sum#847L]
++- Filter (LFSSTAT#844L = cast(3 as bigint))
+   +- SubqueryAlias lfs
+      +- View (`lfs`, [SURVYEAR#841L, SURVMNTH#842L, PROV#843L, LFSSTAT#844L, FINALWT#845L])
+         +- Relation [SURVYEAR#841L,SURVMNTH#842L,PROV#843L,LFSSTAT#844L,FINALWT#845L] parquet
+
+== Optimized Logical Plan ==
+Aggregate [SURVYEAR#841L, PROV#843L], [SURVYEAR#841L, PROV#843L, count(1) AS records#846L, sum(FINALWT#845L) AS weight_sum#847L]
++- Project [SURVYEAR#841L, PROV#843L, FINALWT#845L]
+   +- Filter (isnotnull(LFSSTAT#844L) AND (LFSSTAT#844L = 3))
+      +- Relation [SURVYEAR#841L,SURVMNTH#842L,PROV#843L,LFSSTAT#844L,FINALWT#845L] parquet
+
+== Physical Plan ==
+*(2) HashAggregate(keys=[SURVYEAR#841L, PROV#843L], functions=[count(1), sum(FINALWT#845L)], output=[SURVYEAR#841L, PROV#843L, records#846L, weight_sum#847L])
++- Exchange hashpartitioning(SURVYEAR#841L, PROV#843L, 8), ENSURE_REQUIREMENTS, [plan_id=1883]
+   +- *(1) HashAggregate(keys=[SURVYEAR#841L, PROV#843L], functions=[partial_count(1), partial_sum(FINALWT#845L)], output=[SURVYEAR#841L, PROV#843L, count#852L, sum#853L])
+      +- *(1) Project [SURVYEAR#841L, PROV#843L, FINALWT#845L]
+         +- *(1) Filter (isnotnull(LFSSTAT#844L) AND (LFSSTAT#844L = 3))
+            +- *(1) ColumnarToRow
+               +- FileScan parquet [SURVYEAR#841L,PROV#843L,LFSSTAT#844L,FINALWT#845L] Batched: true, DataFilters: [isnotnull(LFSSTAT#844L), (LFSSTAT#844L = 3)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/content/lfs_benchmark/rows_6392727.parquet], PartitionFilters: [], PushedFilters: [IsNotNull(LFSSTAT), EqualTo(LFSSTAT,3)], ReadSchema: struct<SURVYEAR:bigint,PROV:bigint,LFSSTAT:bigint,FINALWT:bigint>

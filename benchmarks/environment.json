@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "pandas": "2.2.3",
+  "spark": "4.0.5",
+  "cpu_slots": 2,
+  "cpu_visible": 2,
+  "repeats": 5,
+  "memory_total": "MemTotal:       13286932 kB"
+}
