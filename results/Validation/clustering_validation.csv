@@ -1,0 +1,25 @@
+Check,Status
+Expected rows,PASS
+Binary complete inputs,PASS
+Positive weights,PASS
+Method count identity,PASS
+Pattern identity,PASS
+No empty patterns,PASS
+Pattern counts reconcile,PASS
+Finite selection metrics,PASS
+Silhouette bounds,PASS
+All rows assigned,PASS
+Distinct medoids,PASS
+Medoids assigned to own cluster,PASS
+Cluster counts reconcile,PASS
+Weighted shares reconcile,PASS
+Profile percentages valid,PASS
+Weighted duration reconciles,PASS
+Age_Band shares reconcile,PASS
+Gender shares reconcile,PASS
+Education_Level shares reconcile,PASS
+Immigration_Status shares reconcile,PASS
+Province shares reconcile,PASS
+Monthly shares reconcile,PASS
+Mapping unique,PASS
+Mapping reproduces assignments,PASS

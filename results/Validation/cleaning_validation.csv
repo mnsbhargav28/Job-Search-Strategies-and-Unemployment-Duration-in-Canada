@@ -1,0 +1,80 @@
+Check,Status
+Population shape,PASS
+Population status,PASS
+Category counts,PASS
+Duration_Unemployed valid range and integer,PASS
+Duration_Jobless valid range and integer,PASS
+Unemployment duration complete,PASS
+99-week count,PASS
+Joblessness structural blanks,PASS
+Previous job structural blanks,PASS
+Reason not searching inapplicable,PASS
+Search_Public_Agency source codes,PASS
+Search_Employer source codes,PASS
+Search_Relatives_Friends source codes,PASS
+Search_Look_Ads source codes,PASS
+Search_Answer_Place_Ads source codes,PASS
+Search_Other source codes,PASS
+Affirmative counts preserved,PASS
+Every record has a method,PASS
+Total selections,PASS
+Labour_Force_Status documented codes,PASS
+Labour_Force_Status complete,PASS
+Unemployment_Category documented codes,PASS
+Unemployment_Category complete,PASS
+Province documented codes,PASS
+Province complete,PASS
+CMA documented codes,PASS
+CMA complete,PASS
+Age_Group documented codes,PASS
+Age_Group complete,PASS
+Gender documented codes,PASS
+Gender complete,PASS
+Marital_Status documented codes,PASS
+Marital_Status complete,PASS
+Education_Level documented codes,PASS
+Education_Level complete,PASS
+Immigration_Status documented codes,PASS
+Immigration_Status complete,PASS
+Ever_Worked documented codes,PASS
+Ever_Worked complete,PASS
+Previous_Job_Type documented codes,PASS
+Job_Type_Sought documented codes,PASS
+Job_Type_Sought complete,PASS
+Availability documented codes,PASS
+Availability complete,PASS
+Prior_Activity documented codes,PASS
+Prior_Activity complete,PASS
+Record_ID valid integer,PASS
+Survey_Year valid integer,PASS
+Survey_Month valid integer,PASS
+Survey_Weight valid integer,PASS
+All 58 survey months,PASS
+Unique monthly record key,PASS
+No exact duplicate rows,PASS
+Ever-worked and job type applicability,PASS
+Ever-worked and joblessness applicability,PASS
+Labour_Force_Status lossless cast,PASS
+Unemployment_Category lossless cast,PASS
+Province lossless cast,PASS
+CMA lossless cast,PASS
+Age_Group lossless cast,PASS
+Gender lossless cast,PASS
+Marital_Status lossless cast,PASS
+Education_Level lossless cast,PASS
+Immigration_Status lossless cast,PASS
+Ever_Worked lossless cast,PASS
+Previous_Job_Type lossless cast,PASS
+Job_Type_Sought lossless cast,PASS
+Availability lossless cast,PASS
+Prior_Activity lossless cast,PASS
+Duration_Unemployed lossless cast,PASS
+Duration_Jobless lossless cast,PASS
+Record_ID lossless cast,PASS
+Survey_Year lossless cast,PASS
+Survey_Month lossless cast,PASS
+Survey_Weight lossless cast,PASS
+Final shape,PASS
+Only structural blanks remain,PASS
+Parquet round-trip equality,PASS
+Final output exists,PASS

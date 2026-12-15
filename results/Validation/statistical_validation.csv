@@ -1,0 +1,28 @@
+Check,Status
+Input shape,PASS
+Binary methods,PASS
+Count matches methods,PASS
+Duration range,PASS
+Positive finite weights,PASS
+58 months,PASS
+Model variables complete,PASS
+Boundary flag,PASS
+Method tests reconcile,PASS
+Effect sizes bounded,PASS
+A_unadjusted sample,PASS
+A_unadjusted full rank,PASS
+A_unadjusted finite coefficients,PASS
+B_adjusted sample,PASS
+B_adjusted full rank,PASS
+B_adjusted finite coefficients,PASS
+C_categorical sample,PASS
+C_categorical full rank,PASS
+C_categorical finite coefficients,PASS
+D_methods sample,PASS
+D_methods full rank,PASS
+D_methods finite coefficients,PASS
+Boundary sensitivity sample,PASS
+Robustness finite,PASS
+Input unchanged in size,PASS
+Expected regression contrasts,PASS
+All coefficients finite,PASS

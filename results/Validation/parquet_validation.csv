@@ -1,0 +1,4 @@
+Validation,Expected,Actual,Status
+Record Count,6392727,6392727,PASS
+Column Count,60,60,PASS
+Schema Consistency,True,True,PASS

@@ -1,0 +1,15 @@
+Metric,Value
+Source files,58
+Start period,2022-01
+End period,2026-10
+Total observations,6392727
+Total variables,60
+Integer variables,13
+Float variables,47
+Parquet row groups,170
+CSV size (MiB),672.58
+Parquet size (MiB),150.61
+Storage reduction (%),77.61
+Compression ratio,4.47
+Consolidation time (seconds),54.62
+Compression algorithm,Snappy

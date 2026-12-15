@@ -1,0 +1,29 @@
+Check,Status
+Input shape,PASS
+Binary methods,PASS
+Positive weights,PASS
+Count range,PASS
+Count total,PASS
+Count distribution,PASS
+Pattern range,PASS
+Pattern reversible,PASS
+58 periods,PASS
+Features complete,PASS
+Original variables unchanged,PASS
+Weighted mean test,PASS
+Weighted median test,PASS
+Method percentages valid,PASS
+Weighted method identity,PASS
+Intensity groups reconcile,PASS
+Duration shares reconcile,PASS
+Pattern groups reconcile,PASS
+Co-occurrence symmetric,PASS
+Co-occurrence diagonal,PASS
+Age_Band group reconciliation,PASS
+Gender group reconciliation,PASS
+Education_Level group reconciliation,PASS
+Immigration_Status group reconciliation,PASS
+Province group reconciliation,PASS
+Monthly records reconcile,PASS
+Final shape,PASS
+Parquet round trip,PASS

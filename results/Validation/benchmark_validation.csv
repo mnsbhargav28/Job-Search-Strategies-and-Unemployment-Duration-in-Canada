@@ -1,0 +1,141 @@
+Check,Passed
+Original row count,True
+Benchmark columns complete,True
+Warmup equivalence 10000,True
+10000 Pandas run 1,True
+10000 PySpark run 1,True
+10000 PySpark run 2,True
+10000 Pandas run 2,True
+10000 Pandas run 3,True
+10000 PySpark run 3,True
+10000 PySpark run 4,True
+10000 Pandas run 4,True
+10000 Pandas run 5,True
+10000 PySpark run 5,True
+Warmup equivalence 100000,True
+100000 Pandas run 1,True
+100000 PySpark run 1,True
+100000 PySpark run 2,True
+100000 Pandas run 2,True
+100000 Pandas run 3,True
+100000 PySpark run 3,True
+100000 PySpark run 4,True
+100000 Pandas run 4,True
+100000 Pandas run 5,True
+100000 PySpark run 5,True
+Warmup equivalence 500000,True
+500000 Pandas run 1,True
+500000 PySpark run 1,True
+500000 PySpark run 2,True
+500000 Pandas run 2,True
+500000 Pandas run 3,True
+500000 PySpark run 3,True
+500000 PySpark run 4,True
+500000 Pandas run 4,True
+500000 Pandas run 5,True
+500000 PySpark run 5,True
+Warmup equivalence 1000000,True
+1000000 Pandas run 1,True
+1000000 PySpark run 1,True
+1000000 PySpark run 2,True
+1000000 Pandas run 2,True
+1000000 Pandas run 3,True
+1000000 PySpark run 3,True
+1000000 PySpark run 4,True
+1000000 Pandas run 4,True
+1000000 Pandas run 5,True
+1000000 PySpark run 5,True
+Warmup equivalence 2000000,True
+2000000 Pandas run 1,True
+2000000 PySpark run 1,True
+2000000 PySpark run 2,True
+2000000 Pandas run 2,True
+2000000 Pandas run 3,True
+2000000 PySpark run 3,True
+2000000 PySpark run 4,True
+2000000 Pandas run 4,True
+2000000 Pandas run 5,True
+2000000 PySpark run 5,True
+Warmup equivalence 4000000,True
+4000000 Pandas run 1,True
+4000000 PySpark run 1,True
+4000000 PySpark run 2,True
+4000000 Pandas run 2,True
+4000000 Pandas run 3,True
+4000000 PySpark run 3,True
+4000000 PySpark run 4,True
+4000000 Pandas run 4,True
+4000000 Pandas run 5,True
+4000000 PySpark run 5,True
+Warmup equivalence 6392727,True
+6392727 Pandas run 1,True
+6392727 PySpark run 1,True
+6392727 PySpark run 2,True
+6392727 Pandas run 2,True
+6392727 Pandas run 3,True
+6392727 PySpark run 3,True
+6392727 PySpark run 4,True
+6392727 Pandas run 4,True
+6392727 Pandas run 5,True
+6392727 PySpark run 5,True
+SQL equivalence,True
+Partition count 2,True
+Partition warmup 2,True
+Partition 2 run 0,True
+Partition 2 run 1,True
+Partition 2 run 2,True
+Partition 2 run 3,True
+Partition 2 run 4,True
+Partition count 4,True
+Partition warmup 4,True
+Partition 4 run 0,True
+Partition 4 run 1,True
+Partition 4 run 2,True
+Partition 4 run 3,True
+Partition 4 run 4,True
+Partition count 8,True
+Partition warmup 8,True
+Partition 8 run 0,True
+Partition 8 run 1,True
+Partition 8 run 2,True
+Partition 8 run 3,True
+Partition 8 run 4,True
+Partition count 16,True
+Partition warmup 16,True
+Partition 16 run 0,True
+Partition 16 run 1,True
+Partition 16 run 2,True
+Partition 16 run 3,True
+Partition 16 run 4,True
+Uncached warmup,True
+Uncached 0,True
+Uncached 1,True
+Uncached 2,True
+Uncached 3,True
+Uncached 4,True
+Cached warmup,True
+Cached 0,True
+Cached 1,True
+Cached 2,True
+Cached 3,True
+Cached 4,True
+Local master 1,True
+CPU warmup 1,True
+CPU 1 run 0,True
+CPU 1 run 1,True
+CPU 1 run 2,True
+CPU 1 run 3,True
+CPU 1 run 4,True
+Local master 2,True
+CPU warmup 2,True
+CPU 2 run 0,True
+CPU 2 run 1,True
+CPU 2 run 2,True
+CPU 2 run 3,True
+CPU 2 run 4,True
+All framework repetitions,True
+Positive timings,True
+Feature analytical equivalence,True
+Feature records,True
+All framework repetitions,True
+Positive timings,True
