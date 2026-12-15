@@ -1,0 +1,64 @@
+Search_Public_Agency,Search_Employer,Search_Relatives_Friends,Search_Look_Ads,Search_Answer_Place_Ads,Search_Other,Search_Pattern,Cluster_ID,Medoid_Strategy,Records
+0,0,0,0,0,1,32,1,Look at ads,11021
+0,0,0,0,1,0,16,1,Look at ads,4235
+0,0,0,0,1,1,48,1,Look at ads,524
+0,0,0,1,0,0,8,1,Look at ads,31862
+0,0,0,1,0,1,40,1,Look at ads,4197
+0,0,0,1,1,0,24,1,Look at ads,18489
+0,0,0,1,1,1,56,1,Look at ads,2705
+0,0,1,0,0,0,4,1,Look at ads,3261
+0,0,1,0,0,1,36,1,Look at ads,878
+0,0,1,0,1,0,20,2,Employer + Relatives/friends + Look at ads + Answer/place ads,481
+0,0,1,0,1,1,52,2,Employer + Relatives/friends + Look at ads + Answer/place ads,118
+0,0,1,1,0,0,12,1,Look at ads,9646
+0,0,1,1,0,1,44,1,Look at ads,1922
+0,0,1,1,1,0,28,2,Employer + Relatives/friends + Look at ads + Answer/place ads,7817
+0,0,1,1,1,1,60,2,Employer + Relatives/friends + Look at ads + Answer/place ads,1870
+0,1,0,0,0,0,2,1,Look at ads,13000
+0,1,0,0,0,1,34,1,Look at ads,2107
+0,1,0,0,1,0,18,2,Employer + Relatives/friends + Look at ads + Answer/place ads,1854
+0,1,0,0,1,1,50,2,Employer + Relatives/friends + Look at ads + Answer/place ads,325
+0,1,0,1,0,0,10,1,Look at ads,13205
+0,1,0,1,0,1,42,1,Look at ads,2304
+0,1,0,1,1,0,26,2,Employer + Relatives/friends + Look at ads + Answer/place ads,18466
+0,1,0,1,1,1,58,2,Employer + Relatives/friends + Look at ads + Answer/place ads,3342
+0,1,1,0,0,0,6,2,Employer + Relatives/friends + Look at ads + Answer/place ads,2630
+0,1,1,0,0,1,38,2,Employer + Relatives/friends + Look at ads + Answer/place ads,695
+0,1,1,0,1,0,22,2,Employer + Relatives/friends + Look at ads + Answer/place ads,613
+0,1,1,0,1,1,54,2,Employer + Relatives/friends + Look at ads + Answer/place ads,160
+0,1,1,1,0,0,14,2,Employer + Relatives/friends + Look at ads + Answer/place ads,8346
+0,1,1,1,0,1,46,2,Employer + Relatives/friends + Look at ads + Answer/place ads,2249
+0,1,1,1,1,0,30,2,Employer + Relatives/friends + Look at ads + Answer/place ads,14686
+0,1,1,1,1,1,62,2,Employer + Relatives/friends + Look at ads + Answer/place ads,5769
+1,0,0,0,0,0,1,1,Look at ads,1305
+1,0,0,0,0,1,33,1,Look at ads,505
+1,0,0,0,1,0,17,1,Look at ads,175
+1,0,0,0,1,1,49,1,Look at ads,93
+1,0,0,1,0,0,9,1,Look at ads,1624
+1,0,0,1,0,1,41,1,Look at ads,599
+1,0,0,1,1,0,25,1,Look at ads,1411
+1,0,0,1,1,1,57,1,Look at ads,726
+1,0,1,0,0,0,5,1,Look at ads,123
+1,0,1,0,0,1,37,1,Look at ads,97
+1,0,1,0,1,0,21,2,Employer + Relatives/friends + Look at ads + Answer/place ads,42
+1,0,1,0,1,1,53,2,Employer + Relatives/friends + Look at ads + Answer/place ads,36
+1,0,1,1,0,0,13,1,Look at ads,732
+1,0,1,1,0,1,45,1,Look at ads,359
+1,0,1,1,1,0,29,2,Employer + Relatives/friends + Look at ads + Answer/place ads,865
+1,0,1,1,1,1,61,2,Employer + Relatives/friends + Look at ads + Answer/place ads,717
+1,1,0,0,0,0,3,1,Look at ads,484
+1,1,0,0,0,1,35,1,Look at ads,266
+1,1,0,0,1,0,19,2,Employer + Relatives/friends + Look at ads + Answer/place ads,176
+1,1,0,0,1,1,51,2,Employer + Relatives/friends + Look at ads + Answer/place ads,105
+1,1,0,1,0,0,11,1,Look at ads,1178
+1,1,0,1,0,1,43,1,Look at ads,565
+1,1,0,1,1,0,27,2,Employer + Relatives/friends + Look at ads + Answer/place ads,2709
+1,1,0,1,1,1,59,2,Employer + Relatives/friends + Look at ads + Answer/place ads,2344
+1,1,1,0,0,0,7,2,Employer + Relatives/friends + Look at ads + Answer/place ads,239
+1,1,1,0,0,1,39,2,Employer + Relatives/friends + Look at ads + Answer/place ads,139
+1,1,1,0,1,0,23,2,Employer + Relatives/friends + Look at ads + Answer/place ads,51
+1,1,1,0,1,1,55,2,Employer + Relatives/friends + Look at ads + Answer/place ads,91
+1,1,1,1,0,0,15,2,Employer + Relatives/friends + Look at ads + Answer/place ads,983
+1,1,1,1,0,1,47,2,Employer + Relatives/friends + Look at ads + Answer/place ads,851
+1,1,1,1,1,0,31,2,Employer + Relatives/friends + Look at ads + Answer/place ads,2838
+1,1,1,1,1,1,63,2,Employer + Relatives/friends + Look at ads + Answer/place ads,6224

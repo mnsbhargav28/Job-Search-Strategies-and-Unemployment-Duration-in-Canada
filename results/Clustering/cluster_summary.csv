@@ -1,0 +1,3 @@
+Cluster_ID,Medoid_Strategy,Records,Unweighted_Pct,Weighted_Pct,Weighted_Mean_Methods,Weighted_Mean_Weeks,Weighted_Median_Weeks,Weighted_At_99_Pct,Weighted_Mean_Weeks_Exclude_99
+1,Look at ads,129598,59.604744537297236,57.488674436686445,1.6388736613869255,17.28704094012004,8,3.1748617247459623,14.607702177933636
+2,Employer + Relatives/friends + Look at ads + Answer/place ads,87831,40.395255462702764,42.511325563313555,3.7809836351003017,19.830126438846854,11,3.050895149869039,17.338726609659666
