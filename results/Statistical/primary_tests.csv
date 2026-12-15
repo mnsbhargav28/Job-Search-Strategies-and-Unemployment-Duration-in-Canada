@@ -1,0 +1,3 @@
+Test,Statistic,P_Value,Effect_Size,Effect
+Spearman,0.1594161035290307,0.0,0.1594161035290307,Spearman rho
+Kruskal-Wallis,5644.883715504649,0.0,0.025939683085527517,Rank epsilon squared (H-based)

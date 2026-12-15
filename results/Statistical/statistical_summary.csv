@@ -1,0 +1,2 @@
+Records,Spearman_Rho,Unadjusted_Weeks_Per_Method,Adjusted_Weeks_Per_Method,Adjusted_CI_Lower,Adjusted_CI_Upper,Adjusted_P,Adjusted_R2,Boundary_Excluded_Estimate,Elapsed_Seconds,Checks_Passed
+217429,0.1594161035290307,1.5354287136611238,1.54055465056731,1.4535782791933547,1.6275310219412653,4.592048446876444e-264,0.2746153553806676,1.4686821066949096,60.69325998700003,27
