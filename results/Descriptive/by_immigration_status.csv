@@ -1,0 +1,4 @@
+Immigration_Status,Records,Mean_Weeks,Median_Weeks,Weighted_Mean_Weeks,Weighted_Median_Weeks,Weighted_Mean_Methods,Weighted_At_99_Pct,Small_Group,Label
+1,25031,18.06939395150014,9.0,18.03092578430459,10.0,2.7899730268359106,2.3616910791337955,False,Landed 10 or fewer years earlier
+2,29368,21.108110868973032,10.0,21.38854348321793,11.0,2.6043729142752827,4.436951486853424,False,Landed more than 10 years earlier
+3,163030,17.38614365454211,8.0,17.673137347005433,8.0,2.48667553089719,2.9445939246743187,False,Non-immigrant

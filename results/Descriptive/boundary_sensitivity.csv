@@ -1,0 +1,3 @@
+Scenario,Records,Mean_Weeks,Median_Weeks,Weighted_Mean_Weeks,Weighted_Median_Weeks,Weighted_Mean_Methods,Weighted_At_99_Pct,Small_Group
+All eligible records,217429,17.967525031159596,8.0,18.36814029583721,8.0,2.5495130062364293,3.1221618905103443,False
+Exclude 99-week boundary,210888,15.4541842115246,8.0,15.769550933791425,8.0,2.5475434664421517,0.0,False

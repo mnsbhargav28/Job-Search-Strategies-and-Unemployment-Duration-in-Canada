@@ -1,0 +1,6 @@
+Feature,Definition,Role
+Search_Method_Count,Count of six recorded methods,Search feature
+Search_Pattern,"Bit mask in methods list order, least significant bit first",Categorical strategy identifier
+Survey_Period,First day of survey month,Time grouping
+Age_Band,"15–24, 25–44, 45–64, 65+",Demographic grouping
+Duration_Band,Observed weeks grouped into five bands,Outcome-derived; exclude from predictors
