@@ -1,9 +1,21 @@
+# Core data processing
 pandas
 numpy
-pyspark
+pyarrow
+openpyxl
+
+# Statistical analysis and clustering
+scipy
+statsmodels
+scikit-learn
+
+# Visualization
 matplotlib
 seaborn
-scikit-learn
-statsmodels
+
+# Big Data processing (also requires a compatible Java runtime)
+pyspark
+
+# Notebook environment
+ipython
 jupyter
-pyarrow
