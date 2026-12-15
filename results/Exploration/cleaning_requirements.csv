@@ -1,0 +1,14 @@
+Variable,Proposed_Action,Reason,Status
+LFSSTAT,Retain code 3,Unemployed research population,Validated
+FLOWUNEM,Retain codes 2-7,Eligible unemployed job searchers,Validated
+DURUNEMP,Retain integer values 1-99,No missing or invalid durations,Verify upper-limit coding
+Job-search indicators,Create binary reported indicators,Six primary explanatory variables,Verify blank-value interpretation
+Search_Method_Count,Sum six affirmative indicators,Measure search-method breadth,Validated
+Demographic variables,Retain all seven variables,No missing or invalid category codes,Validated against current codebook
+FINALWT,Preserve original survey weights,All weights are positive and valid,Verify weighting methodology
+YNOLOOK,Exclude from analytical dataset,100% structurally blank,Supported by exploration
+TLOLOOK,Exclude from analytical dataset,100% structurally blank,Supported by exploration
+DURJLESS,Preserve blanks and investigate,16.20% blank values,Verify applicability to new entrants
+SURVYEAR and SURVMNTH,Create survey date,All 58 survey months represented,Validated
+Research period,Confirm final analytical period,Downloaded coverage exceeds proposal,Pending decision
+Historical codebooks,Verify historical coding consistency,Ensure consistency across survey years,Pending verification

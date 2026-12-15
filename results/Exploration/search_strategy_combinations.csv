@@ -1,0 +1,64 @@
+LKPUBAG,LKEMPLOY,LKRELS,LKATADS,LKANSADS,LKOTHERN,Frequency,Strategy,Percentage
+0,0,0,1,0,0,31862,Looked at ads,14.65
+0,0,0,1,1,0,18489,Looked at ads + Placed/answered ads,8.5
+0,1,0,1,1,0,18466,Direct employers + Looked at ads + Placed/answered ads,8.49
+0,1,1,1,1,0,14686,Direct employers + Friends/relatives + Looked at ads + Placed/answered ads,6.75
+0,1,0,1,0,0,13205,Direct employers + Looked at ads,6.07
+0,1,0,0,0,0,13000,Direct employers,5.98
+0,0,0,0,0,1,11021,Other methods,5.07
+0,0,1,1,0,0,9646,Friends/relatives + Looked at ads,4.44
+0,1,1,1,0,0,8346,Direct employers + Friends/relatives + Looked at ads,3.84
+0,0,1,1,1,0,7817,Friends/relatives + Looked at ads + Placed/answered ads,3.6
+1,1,1,1,1,1,6224,Public agency + Direct employers + Friends/relatives + Looked at ads + Placed/answered ads + Other methods,2.86
+0,1,1,1,1,1,5769,Direct employers + Friends/relatives + Looked at ads + Placed/answered ads + Other methods,2.65
+0,0,0,0,1,0,4235,Placed/answered ads,1.95
+0,0,0,1,0,1,4197,Looked at ads + Other methods,1.93
+0,1,0,1,1,1,3342,Direct employers + Looked at ads + Placed/answered ads + Other methods,1.54
+0,0,1,0,0,0,3261,Friends/relatives,1.5
+1,1,1,1,1,0,2838,Public agency + Direct employers + Friends/relatives + Looked at ads + Placed/answered ads,1.31
+1,1,0,1,1,0,2709,Public agency + Direct employers + Looked at ads + Placed/answered ads,1.25
+0,0,0,1,1,1,2705,Looked at ads + Placed/answered ads + Other methods,1.24
+0,1,1,0,0,0,2630,Direct employers + Friends/relatives,1.21
+1,1,0,1,1,1,2344,Public agency + Direct employers + Looked at ads + Placed/answered ads + Other methods,1.08
+0,1,0,1,0,1,2304,Direct employers + Looked at ads + Other methods,1.06
+0,1,1,1,0,1,2249,Direct employers + Friends/relatives + Looked at ads + Other methods,1.03
+0,1,0,0,0,1,2107,Direct employers + Other methods,0.97
+0,0,1,1,0,1,1922,Friends/relatives + Looked at ads + Other methods,0.88
+0,0,1,1,1,1,1870,Friends/relatives + Looked at ads + Placed/answered ads + Other methods,0.86
+0,1,0,0,1,0,1854,Direct employers + Placed/answered ads,0.85
+1,0,0,1,0,0,1624,Public agency + Looked at ads,0.75
+1,0,0,1,1,0,1411,Public agency + Looked at ads + Placed/answered ads,0.65
+1,0,0,0,0,0,1305,Public agency,0.6
+1,1,0,1,0,0,1178,Public agency + Direct employers + Looked at ads,0.54
+1,1,1,1,0,0,983,Public agency + Direct employers + Friends/relatives + Looked at ads,0.45
+0,0,1,0,0,1,878,Friends/relatives + Other methods,0.4
+1,0,1,1,1,0,865,Public agency + Friends/relatives + Looked at ads + Placed/answered ads,0.4
+1,1,1,1,0,1,851,Public agency + Direct employers + Friends/relatives + Looked at ads + Other methods,0.39
+1,0,1,1,0,0,732,Public agency + Friends/relatives + Looked at ads,0.34
+1,0,0,1,1,1,726,Public agency + Looked at ads + Placed/answered ads + Other methods,0.33
+1,0,1,1,1,1,717,Public agency + Friends/relatives + Looked at ads + Placed/answered ads + Other methods,0.33
+0,1,1,0,0,1,695,Direct employers + Friends/relatives + Other methods,0.32
+0,1,1,0,1,0,613,Direct employers + Friends/relatives + Placed/answered ads,0.28
+1,0,0,1,0,1,599,Public agency + Looked at ads + Other methods,0.28
+1,1,0,1,0,1,565,Public agency + Direct employers + Looked at ads + Other methods,0.26
+0,0,0,0,1,1,524,Placed/answered ads + Other methods,0.24
+1,0,0,0,0,1,505,Public agency + Other methods,0.23
+1,1,0,0,0,0,484,Public agency + Direct employers,0.22
+0,0,1,0,1,0,481,Friends/relatives + Placed/answered ads,0.22
+1,0,1,1,0,1,359,Public agency + Friends/relatives + Looked at ads + Other methods,0.17
+0,1,0,0,1,1,325,Direct employers + Placed/answered ads + Other methods,0.15
+1,1,0,0,0,1,266,Public agency + Direct employers + Other methods,0.12
+1,1,1,0,0,0,239,Public agency + Direct employers + Friends/relatives,0.11
+1,1,0,0,1,0,176,Public agency + Direct employers + Placed/answered ads,0.08
+1,0,0,0,1,0,175,Public agency + Placed/answered ads,0.08
+0,1,1,0,1,1,160,Direct employers + Friends/relatives + Placed/answered ads + Other methods,0.07
+1,1,1,0,0,1,139,Public agency + Direct employers + Friends/relatives + Other methods,0.06
+1,0,1,0,0,0,123,Public agency + Friends/relatives,0.06
+0,0,1,0,1,1,118,Friends/relatives + Placed/answered ads + Other methods,0.05
+1,1,0,0,1,1,105,Public agency + Direct employers + Placed/answered ads + Other methods,0.05
+1,0,1,0,0,1,97,Public agency + Friends/relatives + Other methods,0.04
+1,0,0,0,1,1,93,Public agency + Placed/answered ads + Other methods,0.04
+1,1,1,0,1,1,91,Public agency + Direct employers + Friends/relatives + Placed/answered ads + Other methods,0.04
+1,1,1,0,1,0,51,Public agency + Direct employers + Friends/relatives + Placed/answered ads,0.02
+1,0,1,0,1,0,42,Public agency + Friends/relatives + Placed/answered ads,0.02
+1,0,1,0,1,1,36,Public agency + Friends/relatives + Placed/answered ads + Other methods,0.02

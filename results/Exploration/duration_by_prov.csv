@@ -1,0 +1,11 @@
+PROV,Category,Count,Mean,Median,Std
+10,Newfoundland and Labrador,13723,17.17,9.0,20.01
+11,Prince Edward Island,6159,14.99,8.0,17.58
+12,Nova Scotia,11000,17.43,9.0,21.1
+13,New Brunswick,12573,16.39,8.0,19.98
+24,Quebec,30763,14.76,8.0,18.84
+35,Ontario,75199,19.86,10.0,23.57
+46,Manitoba,13175,17.65,8.0,22.95
+47,Saskatchewan,11443,17.97,8.0,22.92
+48,Alberta,18366,19.01,10.0,23.07
+59,British Columbia,25028,17.82,8.0,22.16

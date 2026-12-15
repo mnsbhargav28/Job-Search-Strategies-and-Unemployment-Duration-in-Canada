@@ -1,0 +1,8 @@
+Variable,Documented_Categories,Observed_Categories,Missing_Count,Invalid_Count,Unexpected_Codes
+AGE_12,12,12,0,0,[]
+GENDER,2,2,0,0,[]
+MARSTAT,6,6,0,0,[]
+EDUC,7,7,0,0,[]
+IMMIG,3,3,0,0,[]
+PROV,10,10,0,0,[]
+CMA,10,10,0,0,[]

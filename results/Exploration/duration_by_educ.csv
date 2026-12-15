@@ -1,0 +1,8 @@
+EDUC,Category,Count,Mean,Median,Std
+0,0 to 8 years,5855,17.15,8.0,21.74
+1,Some high school,34358,15.56,8.0,20.48
+2,High school graduate,49747,18.2,8.0,22.4
+3,Some postsecondary,15484,16.1,8.0,21.09
+4,Postsecondary certificate or diploma,61406,18.25,9.0,22.05
+5,Bachelor's degree,33717,19.5,10.0,22.78
+6,Above bachelor's degree,16862,20.1,11.0,22.98

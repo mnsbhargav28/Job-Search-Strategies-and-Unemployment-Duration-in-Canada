@@ -1,0 +1,9 @@
+FLOWUNEM,Category,Total_Records,Duration_Available,Prior_Activity_Available,At_Least_One_Search_Method,No_Search_Method_Reported
+1,"Job losers, temporary layoff",9310,9310,0,0,9310
+2,"Job losers, permanent layoff",61868,61868,61868,61868,0
+3,Job leavers,16144,16144,16144,16144,0
+4,"Job leavers/losers (status unknown), worked more than 1 year ago ",19050,19050,19050,19050,0
+5,New entrants,35221,35221,35221,35221,0
+6,"Re-entrants, worked 1 year ago or less",43942,43942,43942,43942,0
+7,"Re-entrants, worked more than 1 year ago",41204,41204,41204,41204,0
+8,Future starts,12066,0,0,0,12066

@@ -1,0 +1,7 @@
+Variable,Method,Reported_Count,Not_Reported_Count,Reported_Mean,Not_Reported_Mean,Reported_Median,Not_Reported_Median,Mean_Difference
+LKPUBAG,Public agency,28652,188777,21.91,17.37,12.0,8.0,4.54
+LKEMPLOY,Direct employers,108994,108435,18.02,17.92,10.0,8.0,0.1
+LKRELS,Friends/relatives,75528,141901,19.27,17.27,10.0,8.0,1.99
+LKATADS,Looked at ads,171600,45829,18.7,15.21,10.0,6.0,3.49
+LKANSADS,Placed/answered ads,100057,117372,19.51,16.65,10.0,8.0,2.86
+LKOTHERN,Other methods,53903,163526,19.58,17.44,10.0,8.0,2.14

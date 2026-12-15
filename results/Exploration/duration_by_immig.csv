@@ -1,0 +1,4 @@
+IMMIG,Category,Count,Mean,Median,Std
+1,"Immigrant, landed 10 or less years earlier",25031,18.07,9.0,21.51
+2,"Immigrant, landed more than 10 years earlier",29368,21.11,10.0,24.77
+3,Non-immigrant,163030,17.39,8.0,21.56
